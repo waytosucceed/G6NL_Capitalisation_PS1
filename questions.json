@@ -1,0 +1,229 @@
+{
+  "heading": "G6_Capitalisation",
+  "topics": [
+    {
+      "heading": "Capitalisation",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Which sentence is correctly capitalised?"],
+    "options": [
+      { "text": "The Nile river flows through egypt." },
+      { "text": "The nile River flows through Egypt." },
+      { "text": "The Nile River flows through Egypt." },
+      { "text": "the Nile river flows through Egypt." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["Choose the correctly capitalised title:"],
+    "options": [
+      { "text": "the Adventures Of Tom Sawyer" },
+      { "text": "The Adventures of Tom Sawyer" },
+      { "text": "The adventures of tom sawyer" },
+      { "text": "The Adventures Of tom Sawyer" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which word should NOT be capitalised?"],
+    "options": [
+      { "text": "Mountain" },
+      { "text": "Everest" },
+      { "text": "Pacific" },
+      { "text": "Dr." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["______ Maria lives in _______."],
+    "options": [
+      { "text": "aunt, rome" },
+      { "text": "Aunt, Rome" },
+      { "text": "Aunt, rome" },
+      { "text": "aunt, Rome" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which acronym is correctly capitalised?"],
+    "options": [
+      { "text": "NaSa" },
+      { "text": "UNESCO" },
+      { "text": "UNICEf" },
+      { "text": "FiFa" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which sentence is correct?"],
+    "options": [
+      { "text": "My Mom said, \"always be kind.\"" },
+      { "text": "My Mom said, \"Always be kind.\"" },
+      { "text": "My mom said, \"Always be kind.\"" },
+      { "text": "my mom said, \"always be kind.\"" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["_______ is a major religion."],
+    "options": [
+      { "text": "christianity" },
+      { "text": "Christianity" },
+      { "text": "CHRISTIANITY" },
+      { "text": "christianity" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["________ Isaac Newton was a scientist."],
+    "options": [
+      { "text": "sir" },
+      { "text": "Sir" },
+      { "text": "SIR" },
+      { "text": "sIr" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which sentence is correct?"],
+    "options": [
+      { "text": "The book \"war and peace\" is long." },
+      { "text": "The book \"war and Peace\" is long." },
+      { "text": "The book \"War And Peace\" is long." },
+      { "text": "The book \"War and Peace\" is long." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": ["The ______ lasted centuries."],
+    "options": [
+      { "text": "middle ages" },
+      { "text": "Middle Ages" },
+      { "text": "middle Ages" },
+      { "text": "MIDDLE AGES" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["She speaks ______ and _______."],
+    "options": [
+      { "text": "french, spanish" },
+      { "text": "French, Spanish" },
+      { "text": "French, spanish" },
+      { "text": "french, Spanish" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["Which book title is correctly capitalised and formatted?"],
+    "options": [
+      { "text": "to kill a mockingbird" },
+      { "text": "TO KILL A MOCKINGBIRD" },
+      { "text": "To kill A Mockingbird" },
+      { "text": "To Kill a Mockingbird" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": ["______ Lincoln led the U.S. during the Civil War."],
+    "options": [
+      { "text": "president" },
+      { "text": "President" },
+      { "text": "PRESIDENT" },
+      { "text": "pResident" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["My birthday is in _______."],
+    "options": [
+      { "text": "September" },
+      { "text": "september" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["_______ baked cookies for us."],
+    "options": [
+      { "text": "grandma" },
+      { "text": "GrandMa" },
+      { "text": "GRANDMA" },
+      { "text": "Grandma" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": ["Which play title is correct?"],
+    "options": [
+      { "text": "romeo and juliet" },
+      { "text": "Romeo And Juliet" },
+      { "text": "Romeo and Juliet" },
+      { "text": "ROMEO AND JULIET" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": ["We sailed across the ______ Ocean."],
+    "options": [
+      { "text": "pacific" },
+      { "text": "Pacific" },
+      { "text": "PACIFIC" },
+      { "text": "pAcific" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": ["What is blockchain technology?"],
+    "options": [
+      { "text": "A way to store paper files" },
+      { "text": "A system of recording information securely using digital blocks" },
+      { "text": "A machine that prints documents" },
+      { "text": "A tool for measuring time" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["Which sentence correctly uses the word documentation?"],
+    "options": [
+      { "text": "The bird made documentation in the tree." },
+      { "text": "She ate documentation for lunch." },
+      { "text": "The scientist kept careful documentation of all the experiments." },
+      { "text": "Documentation is a type of fruit." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": ["What does swindle mean?"],
+    "options": [
+      { "text": "To protect someone from danger" },
+      { "text": "To cheat someone out of money or property" },
+      { "text": "To help someone find a lost item" },
+      { "text": "To teach someone a new skill" }
+    ],
+    "answer": 1
+  }
+]
+
+    }
+  ]
+}
